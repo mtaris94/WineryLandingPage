@@ -3,11 +3,71 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>cantinataris</title>
+    <title>Cantina Taris — Sardinian wines from Santadi</title>
+    <meta name="description" content="A small family winery in Santadi, Sardinia. Tuscan craft, Sardinian soul. Now seeking international partners and importers.">
+  
+    <link rel="stylesheet" href="/src/main.css">
+    
   </head>
   <body>
-    <div id="app"></div>
+    <!-- navbar section -->
+    <header>
+      <div class="main-wrapper">
+        <!-- logo -->
+        <a href="#top">
+          <img src="/images/logo.png" alt="Cantina Taris logo">
+        </a>
+        <button aria-expanded="false" aria-controls="primary-nav">
+          <!-- mobile toggle menu -->
+        </button>
+        
+        <!-- links -->
+        <nav class="nav-links" aria-label="Primary" id="primary-nav">
+          <ul class="nav-links-list">
+            <li class="active">
+              <a href="#story">Story</a>
+            </li>
+            <li>
+              <a href="#wines">Wines</a>
+            </li>
+            <li>
+              <a href="#events">Events</a>
+            </li>
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      
+    </header>
+
+    <!-- main content -->
+    <main>
+      <!-- hero section -->
+      <section id="top" aria-labelledby="hero" class="hero">
+        <!-- bg image -->
+        <div class="hero-bg">
+          <img src="/images/hero-bg.jpeg" alt="" width="2880" height="1620">
+        </div>
+        <div class="hero-content">
+          <h1 lang="it" id="hero"></h1>
+          <p></p>
+        </div>
+        
+      </section>
+
+    </main>
+
+
+
+
+
+
+
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

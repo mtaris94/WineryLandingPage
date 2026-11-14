@@ -1,0 +1,74 @@
+
+/* HEADER */
+header {
+    position: absolute;
+    z-index: var(--z-nav);
+    top: 0;
+    left: 0;
+    width: 100%;
+    border: 3px solid red;
+
+}
+
+.main-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    color: var(--nav-link);
+   
+}
+
+.nav-links-list {
+    border: 2px solid green;
+    display: flex;
+    align-items: center;
+    gap: var(--space-5);
+}
+
+/* HERO */
+.hero {
+    min-height: 100dvh;
+    position: relative;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    object-fit: cover;
+    filter: grayscale(100%) brightness(0.5) contrast(1.2);
+
+}
+
+.hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, var(--overlay-soft) 20%, var(--overlay-mid) 0%, var(--overlay-none) 60%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, var(--overlay-strong) 10%, var(--overlay-none) 100%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+}
