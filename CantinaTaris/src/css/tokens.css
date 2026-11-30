@@ -103,6 +103,7 @@
   --font-heading: "EB Garamond", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;
 
+  --weight-xs: 300;
   --weight-sm: 400;
   --weight-md: 500;
   --weight-lg: 600;
@@ -136,6 +137,7 @@
   --tracking-h5: 0.04em;
   --tracking-label: 0.1em;
   --tracking-caption: 0.08em;
+  --tracking-small: 0.010em;
 
   /* ---------- Spacing ---------- */
   --space-1:  0.25rem;   /*   4 */

@@ -118,6 +118,120 @@ header {
 }
 
 
+/* AWARDS SECTION */
+.awards {
+    background-color: var(--awards-bg);
+    padding-block: var(--space-9);
+    text-align: center;
+}
+
+.awards-eyebrow {
+    color: var(--awards-eyebrow);
+    font-family: var(--font-body);
+    font-size: var(--text-small);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-caption);
+    margin-bottom: var(--space-5);
+}
+
+.awards-title {
+    color: var(--awards-heading);
+    font-family: var(--font-heading);
+    font-size: var(--text-h3);
+    font-weight: var(--weight-lg);
+    line-height: var(--leading-h3);
+    font-weight: var(--weight-xs);
+    margin-block: var(--space-3);
+    letter-spacing: var(--tracking-h3);
+    margin-bottom: var(--space-9);
+}
+
+.awards-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-inline: auto;
+    max-width: 46rem;
+}
+
+.awards-certificates {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: var(--space-4); */
+}
+
+.awards-score {
+    font-family: var(--font-heading);
+    font-size: var(--text-h1);
+    font-weight: var(--weight-md);
+    line-height: var(--leading-h1);
+    color: var(--awards-score);
+    letter-spacing: var(--tracking-h1);
+    margin-bottom: 26px;
+}
+
+.awards-max {
+    font-family: var(--font-body);
+    font-size: var(--text-h6);
+    letter-spacing: var(--tracking-small);
+    font-weight: var(--weight-sm);
+    color: var(--awards-score-scale);
+    margin-left: var(--space-3);
+}
+
+.awards-wine {
+    font-family: var(--font-heading);
+    font-size: var(--text-h5);
+    letter-spacing: var(--tracking-caption);
+    font-weight: var(--weight-sm);
+    color: var(--awards-wine-name);
+    margin-bottom: var(--space-2);
+}
+
+.awards-grape {
+    font-family: var(--text-body);
+    color: var(--awards-text);
+    margin-bottom: var(--space-4);
+}
+
+.awards-certificate {
+    font-size: var(--text-small);
+    color: var(--awards-text);
+    font-family: var(--font-body);
+    margin-bottom: var(--space-6);
+}
+
+.awards-badge {
+    border: var(--border-thin) solid var(--awards-badge-border);
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-small);
+    letter-spacing: var(--tracking-caption);
+    text-transform: uppercase;
+    color: var(--awards-badge-text);
+    font-family: var(--font-body);
+    margin-bottom: var(--space-6);
+}
+
+.awards-file {
+    font-size: var(--text-small);
+    color: var(--awards-link);
+    text-decoration-color: var(--awards-underline);
+    text-underline-offset: 0.4em;
+    text-decoration-line: underline;
+}
+
+.awards-file:hover {
+    color: var(--awards-badge-text);
+}
+
+.awards-file:focus-visible {
+    color: var(--awards-badge-text);
+}
+
+.second-award {
+    border-left: 1px solid var(--awards-divider);
+}
+
 
 /* MEDIA QUERIES */
 @media (max-width: 500px) {
