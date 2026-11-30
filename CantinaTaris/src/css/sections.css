@@ -6,8 +6,13 @@ header {
     top: 0;
     left: 0;
     width: 100%;
-    border: 3px solid red;
+    /* border: 3px solid red; */
+    padding: 21px 200px;
 
+}
+
+.toggle {
+    display: none;
 }
 
 .main-wrapper {
@@ -25,29 +30,16 @@ header {
 }
 
 .nav-links-list {
-    border: 2px solid green;
+    /* border: 2px solid green; */
     display: flex;
     align-items: center;
-    gap: var(--space-5);
+    gap: var(--space-7);
 }
+
 
 /* HERO */
 .hero {
-    min-height: 100dvh;
-    position: relative;
-    display: flex; 
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.hero-bg {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    object-fit: cover;
-    filter: grayscale(100%) brightness(0.5) contrast(1.2);
-
+    padding: 127px 200px;
 }
 
 .hero-bg::after {
@@ -71,4 +63,65 @@ header {
 .hero-content {
     position: relative;
     z-index: 3;
+    /* border: 2px solid green; */
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.hero-title {
+    color: var(--gold-500);
+    font-family: var(--font-heading);
+    font-size: var(--text-h1);
+    line-height: var(--leading-h1);
+    font-weight: var(--weight-md);
+}
+
+.hero-sub {
+    color: var(--gold-100);
+    font-family: var(--font-body);
+}
+
+
+/* STORY SECTION */
+.story-bg {
+    filter: blur(24px) grayscale(100%) brightness(0.5) contrast(1.2);
+    transform: scale(1.1);
+}
+
+.story-content {
+    background-color: var(--story-surface);
+    max-width: 686px;
+    position: relative;
+    z-index: 3;
+    padding: var(--space-6) var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    margin-inline: auto;
+    margin-top: var(--space-12);
+    place-items: center;
+}
+
+.story-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-h5);
+    font-weight: var(--weight-md);
+    line-height: var(--leading-h5);
+    color: var(--story-heading);
+}
+
+.story-text {
+    /* color: var(--story-text); */
+    font-family: var(--font-body);
+}
+
+
+
+/* MEDIA QUERIES */
+@media (max-width: 500px) {
+    .toggle {
+        display: block;
+    }
 }
