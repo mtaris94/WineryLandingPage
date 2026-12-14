@@ -338,6 +338,93 @@ header {
 }
 
 
+/* CTA SECTION */
+.cta-section {
+    background-color: var(--cta-bg);
+    /* padding-block: var(--space-11); */
+    padding-top: 6.9375rem;
+    padding-bottom: 12.75rem;
+    place-items: center;    
+
+}
+
+
+
+.cta-grid {
+    display: grid;
+    grid-template-columns: 23.6875rem 20.75rem;
+    column-gap: 6.75rem;
+    border-radius: var(--radius-lg);
+    
+}
+
+.cta-img-container {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.cta-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9;
+}
+
+.cta-contact {
+    background-color: var(--cta-surface);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6) var(--space-9);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    border-radius: var(--radius-lg);
+}
+
+.cta-eyebrow {
+    font-size: var(--text-body);
+    font-weight: var(--weight-md);
+    letter-spacing: var(--tracking-label);
+    line-height: var(--leading-label);
+    text-transform: uppercase;
+    color: var(--cta-eyebrow);
+}
+
+.cta-heading {
+    font-family: var(--font-heading);
+    font-size: var(--text-h4);
+    font-weight: var(--weight-md);
+    line-height: var(--leading-h6);
+    letter-spacing: var(--tracking-h4);
+    color: var(--cta-heading);
+}
+
+.cta-text {
+    color: var(--cta-text);
+    line-height: var(--leading-h5);
+}
+
+.cta-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 23.875rem;
+    padding-block: var(--space-3);
+    background-color: var(--cta-button-bg);
+    color: var(--cta-button-text);
+    border: var(--border-thick) solid var(--cta-button-border);
+    border-radius: var(--radius-full);
+    font-size: var(--text-h6);
+    font-weight: var(--weight-md);
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    margin-top: var(--space-2);
+}
+
+
 /* MEDIA QUERIES */
 @media (max-width: 500px) {
     .toggle {

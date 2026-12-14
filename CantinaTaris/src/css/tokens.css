@@ -120,6 +120,8 @@
   --text-body:  1rem;       /* 16 */
   --text-small: 0.75rem;    /* 12 */
 
+  --text-button: clamp(1.5rem, 1.221rem + 1.143vw, 2.25rem);
+
   /* ---------- Line heights ---------- */
   --leading-h1: 1;
   --leading-h2: 1.19;
@@ -170,6 +172,7 @@
 
   --border-thin: 1px;
   --border-md: 2px;
+  --border-thick: 4px;
 
   /* ---------- Stacking order ---------- */
   --z-base: 1;
