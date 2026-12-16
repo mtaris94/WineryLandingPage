@@ -86,7 +86,7 @@
   --card-shadow: 4px 4px 2px rgb(0 0 0 / 0.25);
 
   /* ---------- CTA ---------- */
-  --cta-bg:            var(--dark-800);
+  --cta-bg:            var(--dark-900);
   --cta-surface:       var(--dark-25);
   --cta-eyebrow:       var(--gold-600);   /* contrast — see notes */
   --cta-heading:       var(--gold-900);
@@ -95,9 +95,17 @@
   --cta-button-text:   var(--gold-500);
   --cta-button-border: var(--gold-400);
 
+  --cta-button-bg-hover: var(--gold-800);
+  --cta-button-bg-clicked: var(--gold-500);
+  --cta-button-border-clicked: var(--gold-950);
+  --cta-button-text-clicked: var(--gold-950);
+
   /* ---------- Footer ---------- */
   --footer-bg:   var(--dark-500);
   --footer-link: var(--gold-200);
+
+  /* ---------- Section dividers ---------- */
+  --section-divider: var(--gold-700);
 
   /* ---------- Fonts ---------- */
   --font-heading: "EB Garamond", Georgia, serif;
