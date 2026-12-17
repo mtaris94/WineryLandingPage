@@ -17,10 +17,13 @@
       <div class="main-wrapper">
         <!-- logo -->
         <a href="#top">
-          <img src="/images/logo.png" alt="Cantina Taris logo" width="168" height="40">
+          <img src="/images/logo.png" class="nav-logo" alt="Cantina Taris logo" width="168" height="40">
         </a>
-        <button aria-expanded="false" aria-controls="primary-nav" class="toggle">
+        <button aria-expanded="false" aria-label="Open Menu" aria-controls="primary-nav" class="toggle">
           <!-- mobile toggle menu -->
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
         </button>
         
         <!-- links -->
@@ -255,7 +258,8 @@
               <h2 class="cta-heading">Bring a little of Sardinia to your list</h2>
               <p class="cta-text">We work with a small number of partners who care about 
                 where their wine comes from. If that’s you, we’d love to 
-                talk.</p>
+                talk.
+              </p>
               <a class="cta-button" href="mailto:info@cantinataris.com">Get in touch</a>
             </div>
 
@@ -266,12 +270,26 @@
         </div>
       </section>
 
+      
+
     </main>
 
-
-
-
-
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-wrapper">
+        <a href="#top" class="footer-logo" aria-label="Back to top">
+          <img src="/images/footer-logo.png" width="700" height="256" loading="lazy" alt="Cantina Taris, back to top">
+        </a>
+        <nav aria-label="Footer" class="footer-nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="#story" class="footer-links">Story</a></li>
+            <li><a href="#awards" class="footer-links">Awards</a></li>
+            <li><a href="#wines" class="footer-links">Wines</a></li>
+            <li><a href="#contact" class="footer-links">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
 
 
 
