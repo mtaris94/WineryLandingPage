@@ -5,7 +5,6 @@ header {
     top: 0;
     left: 0;
     width: 100%;
-    /* border: 3px solid red; */
     padding: 21px 200px;
 
 }
@@ -29,7 +28,6 @@ header {
 }
 
 .nav-links-list {
-    /* border: 2px solid green; */
     display: flex;
     align-items: center;
     gap: var(--space-7);
@@ -45,7 +43,7 @@ header {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom, var(--overlay-soft) 20%, var(--overlay-mid) 0%, var(--overlay-none) 60%);
+    background: linear-gradient(to bottom, var(--overlay-mid) 0%, var(--overlay-soft) 40%, var(--overlay-none) 60%);
     z-index: 1;
     pointer-events: none;
 }
@@ -62,11 +60,10 @@ header {
 .hero-content {
     position: relative;
     z-index: 3;
-    /* border: 2px solid green; */
-    max-width: 900px;
+    max-width: 50rem;
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-5);
 }
 
 .hero-title {
@@ -75,11 +72,16 @@ header {
     font-size: var(--text-h1);
     line-height: var(--leading-h1);
     font-weight: var(--weight-md);
+    /* letter-spacing: var(--tracking-h1); */
 }
 
 .hero-sub {
     color: var(--gold-100);
     font-family: var(--font-body);
+    font-size: var(--text-label);
+    font-weight: var(--weight-md);
+    letter-spacing: var(--tracking-label);
+    line-height: var(--leading-label);
 }
 
 
@@ -471,6 +473,18 @@ header {
         padding: 3.0625rem 1.5rem 0;
     }
 
+    .hero {
+        padding: 10.625rem 1.5rem 0;
+    }
+
+    .hero-content {
+        max-width: 19.25rem;
+        gap: 1.5rem;
+        
+    }
+
+    
+
     .nav-logo {
         width: 7.375rem;
         height: auto;
@@ -529,7 +543,7 @@ header {
         flex-direction: column;
         align-items: center;
         gap: 2rem;
-        margin-top: 17.1875rem;
+        margin-top: 9.1875rem;
     }
 
     .nav-links-list a {
@@ -546,11 +560,11 @@ header {
     }
 
     .toggle[aria-expanded="true"] .toggle-bar:nth-child(1) {
-        transform: translateY(0.75rem) rotate(55deg) scaleX(0.75);
+        transform: translateY(0.75rem) rotate(50deg) scaleX(0.75);
     }
 
     .toggle[aria-expanded="true"] .toggle-bar:nth-child(3) {
-        transform: translateY(-0.75rem) rotate(-55deg) scaleX(0.75);
+        transform: translateY(-0.75rem) rotate(-50deg) scaleX(0.75);
     }
 
     .awards-list {

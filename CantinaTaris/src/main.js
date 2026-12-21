@@ -1,12 +1,14 @@
 // MOBILE NAV
 
 const toggle = document.querySelector('.toggle');
-const nav = document.querySelectorAll('.nav-links-list a')
+const nav = document.querySelectorAll('.nav-links-list a');
+const hero = document.querySelector('.hero-content');
 
 const openMenu = () => {
     toggle.setAttribute('aria-expanded', 'true');
     toggle.setAttribute('aria-label', 'Close Menu');
     document.body.classList.add('menu-open');
+    hero.classList.toggle('.hidden');
 }
 
 const closeMenu = () => {
